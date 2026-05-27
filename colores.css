@@ -1,0 +1,37 @@
+h1{
+
+    background-color:#2DD2E3;
+    text-align: center;
+    padding:15px;
+    color:white;
+    font-size:40px;
+    color:white;
+    font-size:40px;
+    
+
+}
+.menu1 ul{ 
+        background:#F00A0F;
+        text-align:center;
+        list-style:none;
+        padding:5px;
+        color:white;
+        text-decoration:none;
+        /width:500px;/
+        display:block;
+        
+    }
+.menu1 li{   
+            
+        display:inline-block; }
+
+.menu1 ul li a{  
+                color:white;
+                text-decoration:none;
+                font-size:20px;
+                padding:8px 12px; }
+
+.menu1 a:hover { 
+background-color:black;
+color:white;
+border-radius:5px; }
